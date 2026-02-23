@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huellas Bravas | Ecoturismo en Antioquia</title>
+    <meta name="description"
+        content="Aventuras reales en la naturaleza del Oriente Antioqueño. Senderismo, cascadas, ríos, charcos, acampada y miradores.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Huellas Bravas Logo" class="logo-img">
+                <span class="logo-text">Huellas Bravas</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#aventuras">Aventuras</a></li>
+                <li><a href="#nuestra-tierra">Nuestra Tierra</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto" class="btn-primary">Reservar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="images/hero_visual.png" alt="Amanecer en las montañas de Antioquia">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Recorriendo nuestras tierras</h1>
+            <p class="hero-subtitle">Respira el aire puro del Oriente Antioqueño. Aventuras reales, paisajes imponentes
+                y una conexión profunda con la naturaleza que siempre te ha esperado.</p>
+            <div class="hero-actions">
+                <a href="#aventuras" class="btn-primary btn-large">Descubrir Rutas</a>
+                <a href="#nuestra-tierra" class="btn-secondary btn-large">¿Quiénes Somos?</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Adventures Section (Flip Cards) -->
+    <section class="section pb-bg" id="aventuras">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestras Aventuras</h2>
+                <p>Descubre los tesoros escondidos de nuestra región con experiencias diseñadas para conectar con la
+                    tierra.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1: Corcovado -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/corcovado.jpg" alt="Cerro El Corcovado"
+                                onerror="this.src='images/service_4.png'">
+                            <div class="card-front-content">
+                                <h3>Cerro El Corcovado</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>La Ceja</h3>
+                            <p>Una subida clásica con una vista que te dejará sin aliento. Alcanza la cima donde el aire
+                                es más puro.</p>
+                            <button class="btn-outline view-details" data-adventure="corcovado">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Bonifacio -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/bonifacio.jpg" alt="Cerro Bonifacio"
+                                onerror="this.src='images/service_2.png'">
+                            <div class="card-front-content">
+                                <h3>Cerro Bonifacio</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>El Carmen de Viboral</h3>
+                            <p>Trekking por senderos llenos de historia y naturaleza vibrante en el corazón de la tierra
+                                de la cerámica.</p>
+                            <button class="btn-outline view-details" data-adventure="bonifacio">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: El Retiro -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/retiro.jpg" alt="Salto del Toro" onerror="this.src='images/service_3.png'">
+                            <div class="card-front-content">
+                                <h3>Montañas del Retiro</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Mirador & Cascada</h3>
+                            <p>Visita el Mirador La Cruz y la imponente cascada Salto del Toro. Agua y montaña en
+                                perfecto equilibrio.</p>
+                            <button class="btn-outline view-details" data-adventure="retiro">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: El Capiro -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/capiro.jpg" alt="Cerro El Capiro"
+                                onerror="this.src='images/service_4.png'">
+                            <div class="card-front-content">
+                                <h3>Cerro El Capiro</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Caminata Corta</h3>
+                            <p>Perfecto para una aventura rápida pero intensa. Una de las mejores panorámicas del valle
+                                de Rionegro.</p>
+                            <button class="btn-outline view-details" data-adventure="capiro">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Morro Peñas -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/morro_penas.jpg" alt="Morro Peñas"
+                                onerror="this.src='images/service_2.png'">
+                            <div class="card-front-content">
+                                <h3>Escalada Morro Peñas</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>La Unión</h3>
+                            <p>Pon a prueba tus habilidades en este gigante de piedra. Un reto físico rodeado de
+                                paisajes increíbles.</p>
+                            <button class="btn-outline view-details" data-adventure="morro">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Vistas La Ceja -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/vistas_ceja.jpg" alt="Vistas La Ceja"
+                                onerror="this.src='images/service_1.png'">
+                            <div class="card-front-content">
+                                <h3>Vistas a La Ceja</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Miradores</h3>
+                            <p>Descubre los rincones secretos para contemplar este hermoso municipio desde las alturas.
+                            </p>
+                            <button class="btn-outline view-details" data-adventure="vistas-ceja">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7: Llanogrande & Aeropuerto -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/llanogrande.jpg" alt="Llanogrande"
+                                onerror="this.src='images/service_1.png'">
+                            <div class="card-front-content">
+                                <h3>Llanogrande y Aeropuerto</h3>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>El Valle de Rionegro</h3>
+                            <p>Un recorrido por el valle más exclusivo de Antioquia, con vistas privilegiadas a la pista
+                                del aeropuerto.</p>
+                            <button class="btn-outline view-details" data-adventure="llanogrande">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="nuestra-tierra">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Nuestra Tierra, Nuestro Orgullo</h2>
+                    <p class="lead">Nacimos en el corazón de Antioquia, con el barro en los zapatos y el respeto por la
+                        montaña en nuestra alma.</p>
+                    <p>Huellas Bravas no es solo una agencia de turismo; somos lugareños compartiendo el patio de
+                        nuestra casa. Queremos que sientas el "sabor" tradicional de nuestra gente, la amabilidad paisa,
+                        y la majestuosidad de un entorno natural que hemos cuidado por generaciones.</p>
+                    <ul class="about-features">
+                        <li><span>🌱</span> Consciencia y Ecoturismo Responsable</li>
+                        <li><span>🧗</span> Guías Locales Expertos</li>
+                        <li><span>☕</span> Un cafecito para el alma asegurado</li>
+                    </ul>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="images/service_2.png" alt="Nuestra Tierra" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section pb-bg" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galería de Aventureros</h2>
+                <p>Momentos inolvidables capturados en el corazón de nuestra naturaleza bravía.</p>
+            </div>
+            <div class="masonry-grid">
+                <div class="masonry-item"><img src="images/hero_visual.png" alt="Galeria"></div>
+                <div class="masonry-item"><img src="images/service_3.png" alt="Galeria"></div>
+                <div class="masonry-item"><img src="images/service_4.png" alt="Galeria"></div>
+                <div class="masonry-item"><img src="images/service_1.png" alt="Galeria"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h2>Comienza tu Aventura</h2>
+                    <p>¿Listo para dejar tu huella en el Oriente Antioqueño? Escríbenos y prepararemos una ruta a tu
+                        medida.</p>
+                    <div class="contact-details">
+                        <p><strong>📍 Ubicación:</strong> Oriente Antioqueño</p>
+                        <p><strong>📱 WhatsApp:</strong> +57 300 000 0000</p>
+                        <p><strong>✉️ Email:</strong> aventuras@huellasbravas.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">Ruta de Interés</label>
+                        <select id="interest" name="ruta" required>
+                            <option value="">Selecciona una aventura...</option>
+                            <option value="corcovado">Cerro El Corcovado (La Ceja)</option>
+                            <option value="bonifacio">Cerro Bonifacio (El Carmen)</option>
+                            <option value="retiro">Montañas de El Retiro (Salto del Toro)</option>
+                            <option value="capiro">Cerro El Capiro (Rionegro)</option>
+                            <option value="morro">Morro Peñas (La Unión)</option>
+                            <option value="vistas-ceja">Vistas a La Ceja</option>
+                            <option value="llanogrande">Llanogrande y Aeropuerto</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje Adicional</label>
+                        <textarea id="message" name="mensaje" rows="4"
+                            placeholder="¿Tienes alguna duda o necesidad especial?"></textarea>
+                    </div>
+                    <div id="form-message" class="form-message"></div>
+                    <button type="submit" class="btn-primary" style="width: 100%" id="submit-btn">Enviar
+                        Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Logo" class="footer-logo">
+                <p>Recorriendo nuestras tierras.</p>
+            </div>
+            <div class="footer-social">
+                <p>© 2026 Huellas Bravas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Adventure Modal -->
+    <div class="modal-overlay" id="adventure-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="close-modal">&times;</button>
+            <div class="modal-content">
+                <div class="modal-header-visual">
+                    <img src="" alt="" id="modal-main-img">
+                    <div class="modal-title-box">
+                        <h2 id="modal-title">Nombre de la Aventura</h2>
+                        <span id="modal-location">Ubicación</span>
+                    </div>
+                </div>
+                <div class="modal-body-scroll">
+                    <div class="modal-grid">
+                        <div class="modal-description-side">
+                            <h3>Descripción del Plan</h3>
+                            <p id="modal-desc">Detalles del recorrido...</p>
+
+                            <div class="modal-info-pills">
+                                <div class="pill"><span class="icon">🧗</span> <span id="modal-difficulty">Media</span>
+                                </div>
+                                <div class="pill"><span class="icon">⏱️</span> <span id="modal-duration">4-5
+                                        Horas</span></div>
+                                <div class="pill"><span class="icon">☁️</span> <span id="modal-weather">Templado</span>
+                                </div>
+                            </div>
+
+                            <h3>¿Qué incluye?</h3>
+                            <ul class="benefits-list" id="modal-benefits">
+                                <!-- Benefits injected by JS -->
+                            </ul>
+                        </div>
+                        <div class="modal-gallery-side">
+                            <h3>Más Fotos</h3>
+                            <div class="modal-gallery-grid" id="modal-gallery">
+                                <!-- Gallery injected by JS -->
+                            </div>
+                            <div class="modal-cta-box">
+                                <p>Vive esta experiencia con nosotros.</p>
+                                <a href="#contacto" class="btn-primary" id="modal-book-btn">Reservar Cupo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Form Handling
+        const contactForm = document.getElementById('contact-form');
+        const formMessage = document.getElementById('form-message');
+        const submitBtn = document.getElementById('submit-btn');
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Set loading state
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'Enviando...';
+            formMessage.className = 'form-message';
+            formMessage.innerText = '';
+
+            // Get form data
+            const formData = new FormData(contactForm);
+            const data = Object.fromEntries(formData.entries());
+
+            try {
+                const response = await fetch('https://brahiandl.app.n8n.cloud/webhook/baf8c13f-68ad-4264-bd62-6defac13eea6', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                if (response.ok) {
+                    formMessage.innerText = '¡Gracias! Tu mensaje ha sido enviado con éxito.';
+                    formMessage.classList.add('success');
+                    contactForm.reset();
+                } else {
+                    console.error('Webhook Error Response:', response.status, response.statusText);
+                    throw new Error('Error al enviar');
+                }
+            } catch (error) {
+                console.error('Detailed Form Error:', error);
+
+                // If it's a CORS error from local file, we might still want to show success if the user confirmed it works in n8n
+                // But for now, let's show the error to be honest about the browser blocking it.
+                formMessage.innerText = 'Ups, hubo un problema al enviar tu mensaje. (Error de CORS o URL).';
+                formMessage.classList.add('error');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'Enviar Mensaje';
+            }
+        });
+
+        // Adventure Data
+        const adventuresData = {
+            corcovado: {
+                title: "Cerro El Corcovado",
+                location: "La Ceja, Antioquia",
+                mainImg: "images/corcovado.jpg",
+                fallbackImg: "images/service_4.png",
+                desc: "Una subida clásica por senderos de herradura que históricamente conectaban municipios. El ascenso es vigorizante y la recompensa es una vista panorámica de 360 grados de los valles del Oriente.",
+                difficulty: "Media",
+                duration: "4-5 Horas",
+                weather: "Templado",
+                benefits: ["Guía local experto", "Seguro de asistencia médica", "Refrigerio tradicional (fiambre opcional)", "Agua y sales de hidratación", "Kit de primeros auxilios"],
+                gallery: ["images/service_4.png", "images/service_2.png", "images/service_1.png"]
+            },
+            bonifacio: {
+                title: "Cerro Bonifacio",
+                location: "El Carmen de Viboral",
+                mainImg: "images/bonifacio.jpg",
+                fallbackImg: "images/service_2.png",
+                desc: "Sumérgete en un bosque nativo conservado. Caminarás entre niebla y sonidos de aves exóticas, terminando en un mirador imponente sobre la tierra de la cerámica.",
+                difficulty: "Alta",
+                duration: "6 Horas",
+                weather: "Fresco / Frío",
+                benefits: ["Guía de naturaleza", "Transporte desde el casco urbano", "Seguro de accidentes", "Recuerda artesanal (souvenir)", "Barras energéticas"],
+                gallery: ["images/service_2.png", "images/service_4.png", "images/service_3.png"]
+            },
+            retiro: {
+                title: "Montañas del Retiro",
+                location: "El Retiro, Antioquia",
+                mainImg: "images/retiro.jpg",
+                fallbackImg: "images/service_3.png",
+                desc: "Un recorrido dual que incluye el histórico Mirador La Cruz y la fuerza natural de la cascada Salto del Toro. Caminos verdes llenos de musgo y vida silvestre.",
+                difficulty: "Media-Alta",
+                duration: "5 Horas",
+                weather: "Frío / Húmedo",
+                benefits: ["Guía especializado", "Entrada a reserva natural", "Hidratación completa", "Seguro de aventura", "Café tradicional en la ruta"],
+                gallery: ["images/service_3.png", "images/service_1.png", "images/hero_visual.png"]
+            },
+            capiro: {
+                title: "Cerro El Capiro",
+                location: "Rionegro / La Ceja",
+                mainImg: "images/capiro.jpg",
+                fallbackImg: "images/service_4.png",
+                desc: "El balcón histórico desde donde se contempló la libertad de la región. Una caminata corta pero con una pendiente que te hará sentir la verdadera montaña.",
+                difficulty: "Baja-Media",
+                duration: "3 Horas",
+                weather: "Templado",
+                benefits: ["Guía local", "Charla de historia regional", "Cafecito de la montaña en la cima", "Seguro", "Registro fotográfico digital"],
+                gallery: ["images/service_4.png", "images/hero_visual.png", "images/service_1.png"]
+            },
+            morro: {
+                title: "Morro Peñas",
+                location: "La Unión, Antioquia",
+                mainImg: "images/morro_penas.jpg",
+                fallbackImg: "images/service_2.png",
+                desc: "Un gigante de roca que desafía a los que buscan algo diferente. Es un recorrido entre rocas milenarias y climas de alta montaña.",
+                difficulty: "Media (Exigencia física)",
+                duration: "4 Horas",
+                weather: "Ventoso / Templado",
+                benefits: ["Guía técnico", "Equipo de seguridad básico", "Seguro todo riesgo", "Fruta de la región e hidratación", "Inducción a la escalada básica"],
+                gallery: ["images/service_2.png", "images/service_4.png", "images/service_3.png"]
+            },
+            'vistas-ceja': {
+                title: "Vistas a La Ceja",
+                location: "Veredas de La Ceja",
+                mainImg: "images/vistas_ceja.jpg",
+                fallbackImg: "images/service_1.png",
+                desc: "Un circuito diseñado para los amantes de la fotografía. Visitamos 3 puntos estratégicos donde la arquitectura del pueblo se funde con el verde infinito.",
+                difficulty: "Muy Baja",
+                duration: "3 Horas",
+                weather: "Templado",
+                benefits: ["Guía conductor", "Transporte en vehículo tradicional", "Degustación local (dulces)", "Seguro de viajero", "Acceso a miradores privados"],
+                gallery: ["images/service_1.png", "images/hero_visual.png", "images/service_2.png"]
+            },
+            llanogrande: {
+                title: "Llanogrande y Aeropuerto",
+                location: "Rionegro, Antioquia",
+                mainImg: "images/llanogrande.jpg",
+                fallbackImg: "images/service_1.png",
+                desc: "Recorre los senderos rurales de la zona más exclusiva. Ideal para familias que quieren ver aviones de cerca y disfrutar del valle de Rionegro.",
+                difficulty: "Muy Baja",
+                duration: "3.5 Horas",
+                weather: "Cálido / Templado",
+                benefits: ["Guía bilingüe disponible", "Kit de hidratación", "Seguro de asistencia", "Box Lunch premium", "Transporte opcional"],
+                gallery: ["images/service_1.png", "images/service_3.png", "images/hero_visual.png"]
+            }
+        };
+
+        // Modal Elements
+        const modal = document.getElementById('adventure-modal');
+        const closeBtn = document.getElementById('close-modal');
+        const viewButtons = document.querySelectorAll('.view-details');
+
+        // Function to open modal
+        const openModal = (adventureKey) => {
+            const data = adventuresData[adventureKey];
+            if (!data) return;
+
+            document.getElementById('modal-title').innerText = data.title;
+            document.getElementById('modal-location').innerText = data.location;
+            document.getElementById('modal-desc').innerText = data.desc;
+            document.getElementById('modal-difficulty').innerText = data.difficulty;
+            document.getElementById('modal-duration').innerText = data.duration;
+            document.getElementById('modal-weather').innerText = data.weather;
+
+            const mainImg = document.getElementById('modal-main-img');
+            mainImg.src = data.mainImg;
+            mainImg.onerror = () => { mainImg.src = data.fallbackImg; };
+
+            const benefitsList = document.getElementById('modal-benefits');
+            benefitsList.innerHTML = data.benefits.map(b => `<li>✓ ${b}</li>`).join('');
+
+            const galleryGrid = document.getElementById('modal-gallery');
+            galleryGrid.innerHTML = data.gallery.map(img => `<div class="gallery-mini"><img src="${img}" alt="Galería"></div>`).join('');
+
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent scroll
+        };
+
+        // Event Listeners
+        viewButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const key = e.target.getAttribute('data-adventure');
+                openModal(key);
+            });
+        });
+
+        const closeModalFunc = () => {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        };
+
+        closeBtn.addEventListener('click', closeModalFunc);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModalFunc();
+        });
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) closeModalFunc();
+        });
+
+        document.getElementById('modal-book-btn').addEventListener('click', () => {
+            closeModalFunc();
+        });
+
+        // Simple script for navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>
